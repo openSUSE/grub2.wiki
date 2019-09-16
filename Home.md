@@ -75,9 +75,10 @@ history linear helps us to know the delta from upstream.
 
 Doing force push to code stream branch is prohibited. We will enable branch
 protection feature to prevent accepting it accidently. If you want to revert a
-commit, use revert commit. If you want to fix a broken commit, remember to
-mention it in commit description. We will tide them up by squashing in the
-event of rebaseing to new upstream tag.
+commit, use _git revert_ command. If you want to fix broken commits, use _git
+commit --fixup_ or _git commit --squash_ to have it obvious in the commit
+message. We will tidy them up in the event of rebaseing to new upstream tag and
+those command helps to get things done in an automated way.
 
 #### Alias branch to latest code stream
 
@@ -173,6 +174,8 @@ service to make it effective.
 ### TODO:
 
 - Add description to each file used by obs_scm
+- Add rule to git commit --fixup and git revert
+- Add description for rebase will skip commits that is also part of upstream
 
 ### Resources
 
